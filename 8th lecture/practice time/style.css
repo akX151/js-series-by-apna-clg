@@ -1,0 +1,30 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100vh;
+    width: 100vh;
+    background-color: pink;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.btn{
+    height: 7vh;
+    width: 10vw;
+    background-color: aquamarine;
+    color: black;
+    font-weight: bold;
+    text-align: center;
+    align-items: center;
+    margin: 22rem;
+    border: 3px solid mediumseagreen;
+    border-radius: 5px;
+}
+
+.btn:hover{
+    color: rgb(40, 37, 37);
+    background-color: rgb(14, 235, 161);
+}

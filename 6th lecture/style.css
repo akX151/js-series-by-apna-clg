@@ -1,0 +1,38 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100vh;
+    width: 100%;
+    font-family: Arial, sans-serif;
+    background-color: pink;
+}
+
+.heading-class{
+    background-color: yellow;
+    color: red;
+    padding: 10px;
+}
+
+h4{
+    color: blueviolet;
+    padding: 10px;
+}
+
+p{
+    color: green;
+    padding: 10px;
+}
+
+button{
+    padding: 10px;
+    background-color: #4CAF50;
+    border: 2px solid #96e199;
+    color: purple;
+    border-radius: 5px;
+    margin: 10px;
+    font-weight: bold;
+}
